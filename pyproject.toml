@@ -1,0 +1,5 @@
+[tool.pytest.ini_options]
+addopts = "-v -l"
+pythonpath = ["src"]
+testpaths = ["tst"]
+python_files = ["*_test.py"]
